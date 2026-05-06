@@ -10,7 +10,6 @@ A simple and interactive Tourist Guide Web Application that helps users explore 
 👉 Visit the website:
 https://kaleidoscopic-biscotti-a242e5.netlify.app/
 
-(Replace this with your actual Netlify URL)
 
 
 ---
