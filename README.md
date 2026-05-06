@@ -8,7 +8,7 @@ A simple and interactive Tourist Guide Web Application that helps users explore 
 🚀 Live Demo
 
 👉 Visit the website:
-https://your-netlify-link.netlify.app
+https://kaleidoscopic-biscotti-a242e5.netlify.app/
 
 (Replace this with your actual Netlify URL)
 
